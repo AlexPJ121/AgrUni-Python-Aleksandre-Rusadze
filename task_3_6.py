@@ -7,6 +7,6 @@ numb = [0, 1]
 for i in range(2, n):
   numb.append(numb[i-1] + numb[i-2])
 if n==1:
-  print(numb[0])
+  print([0])
 else:
   print(numb)
