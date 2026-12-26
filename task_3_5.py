@@ -8,13 +8,9 @@ d=[]
 for i in range(len(a)):
   if a[i] in characters:
     c.append(a[i])
-  else:
-    continue
 for i in range(len(b)):
   if b[i] in characters:
     d.append(b[i])
-  else:
-    continue
 e=set(c)
 f=set(d)
 if e==f:
