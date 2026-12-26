@@ -1,10 +1,10 @@
 word = input('write the word you want to check: ')
 a='abcdefghijklmnopqrstuvwxyz'
-characters=list(word.lower()) #pirveli uppercasedan 'dacva'
+characters=word.lower() #pirveli uppercasedan 'dacva'
 letters=[]
-for i in range(len(characters)):
-  if characters[i] in a:
-    letters.append(characters[i])
+for i in characters:
+  if i in a:
+    letters.append(i)
 if letters == letters[::-1]:
   print('is palindrome')
 else:
